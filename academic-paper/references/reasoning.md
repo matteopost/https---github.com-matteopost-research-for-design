@@ -1,0 +1,19 @@
+# Critical reasoning and synthesis
+
+Formulate the proposition explicitly and identify whether it is descriptive, conceptual, causal, interpretive, evaluative, normative or a design judgement. Map its premises, warrant and scope. Compare plausible alternatives by the evidence that supports, weakens or would distinguish them. Use counterexamples where useful and revise or abandon claims whose warrants fail. Use deductive reasoning for implications, inductive reasoning for bounded generalisation, and abduction to compare explanatory hypotheses. Label the mode where it helps the reader assess the inference.
+
+Separate causal mechanisms and common causes from association. Ask whether a change would occur absent the proposed cause and what evidence could answer that question. Identify necessary and sufficient conditions independently. Distinguish evidence of absence from an incomplete search. Separate conceptual incompatibility and differences of method or scope from actual empirical disagreement. Keep genuine disagreement visible. Hypothesised moderators require evidence before being used as explanations.
+
+Before critiquing a theory, reconstruct what it explains and identify whether the unresolved question lies within its intended scope. Compare the strongest sustainable alternative, including the evidence that would distinguish it and the resulting limits to the claim.
+
+For each contested concept, record its source definition, operational use, boundaries, relevant distinctions and unsettled meaning. When transferring a theory, construct or requirement, show what the contexts share, what changes, and which assumption carries the transfer. Revisit sources when the warrant requires it. Seek strong counterevidence to the researcher's position as readily as to alternatives. Avoid ritual criticism.
+
+For synthesis, group material by argument, method, phenomenon or evidential relationship. Check whether sources share data. Distinguish new interpretive constructs from authors' concepts and from comparative empirical results. Report gaps only with relevant corpus/search limits, and qualify novelty separately from practical relevance and contribution. A conceptual distinction, procedure, articulated design insight or critique can contribute without a novelty claim. A proposed contribution remains provisional until evidence and researcher adoption justify its status.
+
+For optional mentoring, ask the question that exposes an unresolved assumption, method choice, evidential limit or consequence. Explain why the answer changes the work. Offer examples of possible lines of reasoning, then summarise the user's confirmed decisions separately from proposals. Finish when the question is resolved or the next evidence requirement is clear.
+
+## Identify what the theory does
+
+A theory may explain a process, predict a result, interpret a meaning, sensitise attention, support normative assessment, emerge from inquiry or frame a design conjecture. Make the role and relevant assumptions explicit where they matter. Ask what entities or constructs are related, through which process, under which conditions and at what level. Moving from individual cognition to participation or institutional change requires an explicit evidential bridge. Keep normative commitments separate from descriptions, and the editor's design implication apart from an obligation attributed to a source.
+
+Where causal identification matters, identify predictor or exposure, outcome, relevant confounding, possible mechanisms and modifying conditions. A diagram is a model of proposed relations until evidence supports those relations. Choose adjustment using the inferential aim and defensible timing/causal assumptions. Variables after exposure, including mediators, need special care. Preserve unexpected findings and record how actual inquiry changed the initial account. Propose consequential revisions to theory or contribution for researcher approval.

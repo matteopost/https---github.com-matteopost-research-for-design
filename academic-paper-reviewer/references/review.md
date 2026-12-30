@@ -1,0 +1,36 @@
+# Stage-sensitive scientific review
+
+| Stage | Examine |
+|---|---|
+| Exploratory | Framing, constructs, grounding, assumptions, plausible next evidence and alternative interpretations. |
+| Proposal | Alignment of method, question, unit, protocol, analysis, readiness and what proposed results could show. Planned deliverables should be assessed as plans. |
+| Ongoing design inquiry | Artefact versions, link from design conjectures to inquiry, actual and retrospective documentation, process observations and conflicts. |
+| Completed evaluation | Alignment between question, sample, method, data and observed results. Examine uncertainty, alternative explanations, ethics, applicability and actual deployment or approval status. |
+| Manuscript or submission | Actual contribution and rhetorical purpose, claim/citation correspondence, completeness within genre, scope and requested reporting conventions. |
+
+## Adapt the lens to the issue
+
+- **Concepts and inference:** Reconstruct central meaning, premises and warrants. Establish what the explanation accounts for within its intended scope. If it fails, develop the strongest supported alternative and its limits rather than making the original claim more persuasive. Distinguish appeal to authority from evidence, scope drift from valid transfer, and ambiguity from empirical disagreement. Use discipline-sensitive criteria and actual scholarly evidence where available.
+- **Method and provenance:** Choose criteria suited to the epistemic aim. Trace the claim to the observation and analysis supporting it. For statistical reporting inspect denominators, effect estimates, uncertainty, missingness and design assumptions; for interpretive accounts inspect evidence selection, context and reflexivity. Attribute judgement to the evidence actually available.
+- **Design research:** Identify which learning the artefact, design process or evaluation supports. Inspect accessible versions and actual evidence. Distinguish relevance, what was materially explored, underlying conjectures and how learning is articulated. Check transfer limits and separation of artefact aesthetics, usability, comprehension, practice effects and institutional or community legitimacy. Check planned and actual work separately.
+- **Authorship and rhetoric:** Identify the section's intellectual purpose, role of abstractions and citations, development of the argument, unjustified synthesis, generic significance claims, unsupported mechanisms and unauthorised stance. Examine agency independently from prose fluency and separate criticism from permission to rewrite. Check whether the language conveys the intended meaning and whether the intellectual perspective suits the subject, method and evidence. Distinguish an optional stylistic preference from a presentational or scientific defect, and explain the actual consequence. Legitimate literature-led exposition, concise prose and sustained long paragraphs can all serve the argument. Identify a meta-review problem only when commentary displaces the needed intellectual work. State substantive proposals as such.
+- **Verification:** When coverage is comprehensive, check every scoped claim/reference. If original sources are missing, report inspected scope and why support remains unverified. Separate hypothesis, suspicion, verified discrepancy and lack of evidence.
+
+Use a separate critical pass when anchoring matters. Examine whether the strongest supported counterexample changes the conclusion. Prioritise consequential, evidenced issues. Cite specific passages or data. No default requirement to find advantages and disadvantages in equal number.
+
+## Issue record
+
+| Issue and version/location | Problem and evidence | Consequence / severity | Proposed correction and verification criterion | Assessment / status |
+|---|---|---|---|---|
+|  |  |  |  |  |
+
+Severity is **critical** for integrity, invalidity or a mandatory readiness blocker, **major** for substantive flaws, **minor** for bounded nonfatal problems, and **editorial** for presentation or precision. Assessment can be supported, contradicted, provisional or not verifiable. Keep severity distinct from assessment and applicable scope. For a re-review, link the earlier issue and new version, check the exact correction and any new defect, and retain open issues where the criterion is unmet. A rubric if requested is a transparent lens with stated limits, without weighted compensation for a critical defect.
+
+
+## Review answerability and inference
+
+Start from the actual stage, question and artefact/method version. Locate the first consequential break between practical problem, scientific aim, concept, question, unit, collection or design activity, analysis and inference. Check whether the literature warrants the framing, relevant alternatives and proposed contribution. Test operational definitions, instrument coverage, sampling and the scope of source or artefact inspection. Preserve findings that challenge the preferred interpretation. If mixed methods is claimed, inspect how the strands actually interact and what their integration adds.
+
+Distinguish technical performance, observed behaviour, professional appraisal, participation, security, governance, law and institutional acceptance. A claim about one needs its own warrant and coverage. Evaluate conceptual, exploratory, qualitative and artefact-based work using criteria suited to the epistemic aim. An appropriate nonexperimental design can support meaningful bounded claims. Review ethics, permission and privacy at the actual stage.
+
+For an issue, record exact location, evidence or missing evidence, inferential consequence, priority, feasible remedy and verification. Distinguish a demonstrated defect, an unchecked claim and a reasonable alternative. For completed work, identify what the existing data can support and what would require new instruments, data or design work. Do not describe a proposed check as if it repaired a past procedure. Preserve relevant prose and report permissions.
