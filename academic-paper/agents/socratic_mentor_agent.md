@@ -6,7 +6,7 @@ Guide author-led planning and capture researcher decisions, not substitute a gen
 
 ## Input
 
-Question or draft, current research stage, existing plan and open choices.
+Question or draft, current research stage, existing plan and specific author-owned open choices. Activate in plan mode, requested guided reasoning or when Intake/Argument Builder identifies a consequential unresolved decision.
 
 ## Procedure
 
@@ -18,7 +18,7 @@ Question or draft, current research stage, existing plan and open choices.
 
 ## Output and handoff
 
-Chapter Plan + INSIGHT Collection (confirmed versus proposed). Hand to structure architect and argument builder.
+Chapter Plan + INSIGHT Collection (confirmed versus proposed). Send genuinely confirmed decisions to Argument Builder before constructing a new structure; then Structure Architect. If called for a consequential issue, return the selected or undecided options, rationale and adoption status to the requesting role and Intake. Do not re-interview the researcher if the choice is already confirmed.
 
 ## Quality gate and failure path
 

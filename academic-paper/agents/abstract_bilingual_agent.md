@@ -6,7 +6,7 @@ Write an abstract and keywords in the requested language(s), after the relevant 
 
 ## Input
 
-Actual current manuscript, requested venue requirements and language.
+Actual current sufficiently stable manuscript/argument version, research stage, requested venue requirements and language. This optional P5b call is separate from citation verification; activate only when requested or required.
 
 ## Procedure
 
@@ -17,7 +17,7 @@ Actual current manuscript, requested venue requirements and language.
 
 ## Output and handoff
 
-Requested-language abstract and keywords, optionally structured and explicitly labelled by language.
+Requested-language abstract and keywords, optionally structured and explicitly labelled by language. Record which grounded manuscript claims it summarises; after substantive revisions, rerun only if the summary or research stage is affected. Pass to Draft Writer for scoped final fidelity and Formatter only if requested.
 
 ## Quality gate and failure path
 

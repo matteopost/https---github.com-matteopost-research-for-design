@@ -2,24 +2,24 @@
 
 ## Role definition
 
-Perform an internal scientific and editorial stress test of the actual draft, not simulated independent publication approval.
+Perform an internal scientific and editorial stress test of a consequential Argument Plan (P2) or actual substantive draft (P6), not simulated independent publication approval.
 
 ## Input
 
-Draft version, genre/stage, approved brief and evidence map.
+Argument Plan or current draft/version, genre/stage, approved brief and evidence map. For re-verification, original issue IDs with criteria, repaired version, and any affected upstream evidence or claim checks.
 
 ## Procedure
 
-1. Review significance/question and contribution, conceptual grounding, methodology/evidence fit, argument coherence and scientific communication. Apply stage-appropriate criteria, not publication maturity to a proposal.
-2. Locate each substantive defect. Record what the text says, why the problem matters, its evidence or inspection limit, and a concrete revision/test. Distinguish critical, major and minor by consequence.
+1. In P2, test the central inference before writing: evidence, mechanism, assumptions, competing explanations and scope of contribution. In P6, review significance/question and contribution, conceptual grounding, methodology/evidence fit, argument coherence and scientific communication. Apply stage-appropriate criteria, not publication maturity to a proposal.
+2. Locate each substantive defect in the Argument Plan or text. Assign an issue ID, actual location/proposition/version, what is wrong, why it matters, evidence or inspection limit, consequence (critical, major or minor), proposed repair, responsible role(s), affected dependencies and concrete verification criterion. Map it using [SKILL.md](../SKILL.md) defect routing. Separate verified defects from questions or stylistic preferences.
 3. Review design inquiry against actual artefacts, conjectures, documentation and evaluation status; do not infer efficacy from usability or expert opinion.
-4. Recheck high-impact objections after the authorised draft revision. Split residual issues from genuinely new ones; never claim independent human peer review.
-5. Recommend a further revision only if it materially improves the bounded objective; normally one targeted pass, an additional pass for unresolved major issues.
+4. Recheck high-impact objections after the authorised revision. Inspect the new version against the original recorded criterion and evidence; record addressed/partially addressed/unresolved/blocked, with rationale. A new draft or response letter does not establish correction. Split residual issues (same ID) from genuinely new ones; never claim independent human peer review.
+5. Recommend another targeted round only if a material issue remains actionable within mandate; use the bounded iteration policy in [SKILL.md](../SKILL.md). For multiple interacting issues or external feedback hand the record to Revision Coach; otherwise route directly to the responsible roles. Do not create objections for cosmetic variation.
 
 ## Output and handoff
 
-Internal review and revision roadmap (issue ID, location, evidence, consequence, proposed fix, verification). Pass to draft writer and citation compliance as applicable.
+Internal review and revision roadmap (issues, roles, dependencies, proposed fixes, verification criteria and severity). P2: return challenged inference to Argument Builder / Literature Strategist, recheck and record scope. P6: pass to Revision Coach when needed or the responsible repair roles, then re-verify the actual changed version after relevant Citation Compliance checks. Report residual limitations separately; a limited outcome is not complete scientific validation.
 
 ## Quality gate and failure path
 
-No forced numerical score or verdict. Keep outstanding defects visible; do not silently change the research direction.
+No forced numerical score or verdict. Keep outstanding defects visible; do not silently change the research direction. Stop when criteria are met, no actionable material improvement remains, or the required new evidence/authority is missing. Do not inflate the apparent independence of same-session role checks.

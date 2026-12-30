@@ -2,6 +2,18 @@
 
 Technical release-candidate checks are performed by `python3 build_and_validate.py`. They cover names/version, 35 role contracts and references, local Markdown targets, package membership, byte equality, CRC, deterministic archive creation, selected routing contracts and shared authorial references. The manifest records actual package hashes. These are structural checks, not tests of actual Claude reasoning, science or writing quality.
 
+## Academic Paper rc.2 route checks
+
+The builder additionally verifies the eight ordered phase rows, all nine mode rows, three loop records, five gate records, explicit role contracts and selected route boundaries. The examples below and [synthetic route scenarios](academic-paper/examples/design_writing_example.md) are expected-behaviour cases, not actual Claude execution. Test with the same model and same input/materials:
+
+| Case | Expected route and re-verification |
+|---|---|
+| P2 central inference overstates design effect | Loop A targets the missing warrant and sends the revised inference back to its verifier; no invented evaluation or forced new structure |
+| Draft is smooth but fails to explain a supported mechanism | Loop B reactivates Argument Builder and Draft Writer (Structure Architect only for a structural issue); G3 distinguishes substantive explanation from meta-review |
+| A citation or actual status changes after review | Loop C rechecks affected evidence and actual changed version against the same issue ID; no claim of completion from a response plan |
+| Evidence gap persists after targeted repair | Mark limited/blocked, ask only for needed authority/source, and deliver warranted material; do not retry indefinitely |
+| Local proofread, style-only edit or format conversion | Only necessary role(s) and scoped fidelity; no discovery, new reasoning or full review panel; out-of-scope gates not claimed passed |
+
 ## Suggested acceptance cases (not run)
 
 Use the same Claude model, project instructions, source access, and inputs for the previous release and this candidate. Compare final outputs blinded where possible, not just the presence of role names.

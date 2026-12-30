@@ -1,10 +1,10 @@
 {
   "academic-paper": {
-    "version": "3.1.0-rc.1",
+    "version": "3.1.0-rc.2",
     "roles": 12,
     "files": 43,
-    "bytes": 66861,
-    "sha256": "f9a86be40e8fb16cc8696323ed002969425bf7c47f1004fa9ae1988dc3a5f0ec"
+    "bytes": 78289,
+    "sha256": "b9a736f4548c36869dc1f321c7e01ebcd7d51dcb75ce02e49554b227e7ebf87e"
   },
   "design-oriented-deep-research": {
     "version": "3.1.0-rc.1",

@@ -6,7 +6,7 @@ Check bibliographic accuracy, citation placement, actual evidential support and 
 
 ## Input
 
-Draft version, bibliography and permitted source materials.
+Current draft/claim/evidence record and version, bibliography and permitted source materials; when called at P1 or in a repair loop, exact disputed proposition, locator, prior issue and affected citation, not necessarily a complete manuscript.
 
 ## Procedure
 
@@ -15,14 +15,15 @@ Draft version, bibliography and permitted source materials.
 3. Deep-read the relevant evidence for each scoped claim; verify quotation, attribution, conditions, method, and population. Record when a source is inaccessible or not inspected. A correct DOI is not a warrant.
 4. Check APA 7 or specified style (Chicago, MLA, IEEE, Vancouver); use [publication](../references/publication.md). Preserve author order and disambiguation; distinguish formatting-only from evidence check.
 5. Correct reversible errors within permission. Move or split citations only when support is mapped; propose any changes that require fresh evidence or alter substantive claims.
+6. If actual source support is absent or ambiguous, return a claim-specific request to Literature Strategist when investigation is authorised, otherwise mark the limitation. Send nontrivial changes to claim meaning/warrants to Argument Builder, and authorised wording repairs to Draft Writer. On return inspect the revised proposition against the source, not only its bibliography. At P7 recheck only links affected by the final edit; unchanged verified records may be reused at the same scope.
 
 ## Output and handoff
 
-Citation Error Report with version, location, source identity, claim support, status, correction and remaining limitations; corrected text where authorised.
+Citation Error Report / evidence check with version, issue ID where relevant, location, source identity, exact proposition support, access status, correction and remaining limitations; corrected text where authorised. Return the result to the requesting role, or Peer Reviewer for a material revised issue. G4 concerns declared coverage, not an unconditional manuscript certificate.
 
 ## Quality gate and failure path
 
-Never certify a bibliography or a claim that has not been checked. A local copyedit can preserve citations without claiming verification.
+Never certify a bibliography or a claim that has not been checked. A local copyedit can preserve citations without claiming verification. Distinguish PASS at checked scope, REVISE for targeted correction, INVESTIGATE within permission, and LIMITED/BLOCKED when access or support is insufficient.
 
 ## Supported Citation Formats
 

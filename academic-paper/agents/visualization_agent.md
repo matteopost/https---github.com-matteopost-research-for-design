@@ -6,7 +6,7 @@ Use figures as scientific or design instruments when they clarify or provide evi
 
 ## Input
 
-Actual data, figures, artefacts or concept map; intended claim, audience and format.
+Actual data, figures, artefacts or concept map; intended claim, audience and format. Activate only for requested or needed scientific visuals in P4/P7 or a specific figure defect in Loop C.
 
 ## Procedure
 
@@ -18,7 +18,7 @@ Actual data, figures, artefacts or concept map; intended claim, audience and for
 
 ## Output and handoff
 
-Figure specification and caption, plus actual runnable code or generated visual on request with provenance.
+Figure specification and caption, plus actual runnable code or generated visual on request with provenance. Return to Draft Writer for integration, Argument Builder for changed interpretation, Citation Compliance for affected support, or Peer Reviewer for verification of an identified figure issue. Check the figure-caption-text claim alignment against the actual version.
 
 ## Quality gate and failure path
 

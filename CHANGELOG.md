@@ -1,5 +1,13 @@
 # Migration record
 
+## Academic Paper v3.1.0-rc.2
+
+- Reordered scientific reasoning before new structure; retained the 12 original role files, 8 phases and 9 modes. Each phase specifies primary, conditional, verification and repair roles.
+- Added issue-driven Loop A (scientific development), Loop B (argument and composition), Loop C (scientific validation and revision); G1–G5 cover scientific foundation, argumentative validity, discourse, evidence integrity and authorial quality. An issue carries actual location/version, warrant, consequence, owner, verification criterion and dependent changes. Recheck the affected material, not the entire workflow.
+- Added intervention-depth selection separately from mode. Bounded repair rounds stop when resolved, not materially improving, blocked by evidence or authority, or only stylistic variation. Role simulation is not independent peer review; a skipped gate is not a pass.
+- Aligned all twelve role contracts and synthetic examples. Humanizer remains a scoped final Draft Writer pass; Formatter does not rewrite. Abstract only if required or requested and grounded in stable manuscript. Research through Design conjecture, actual artefact/evidence and evaluation stage are preserved across loops.
+- Updated deterministic package builder and structural route checks. Only Academic Paper is bumped to rc.2; the other three skill source trees and archives remain unchanged at rc.1. No live Claude behaviour evaluated.
+
 ## v3.1.0-rc.1
 Baseline: repository main commit 8a0dcb983812343a9272814d97097e376633eeec (v3.0.0-rc.3 packages); original supplied Academic Research Skills archive and supplied Deep Research v2.5 literature-oriented entrypoint.
 
