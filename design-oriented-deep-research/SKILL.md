@@ -1,33 +1,73 @@
 ---
 name: design-oriented-deep-research
-description: "Investigate a concept, discover and compare sources, read a paper deeply, check a claim, conduct an evidence synthesis, or develop a research or Research through Design method. Use for richieste di ricerca, verifica delle fonti, or lettura critica. For prose edits or manuscript peer critique, use the requested editing or review capability instead. Runs on supplied sources alone when required."
+description: "Investigate scientific questions, conduct literature orientation, deep reading, literature synthesis, evidence verification, methodology, research through design and research planning. Use for deep research, literature review, fact-check, systematic review or guided research. Standalone and independent from writing."
 license: "CC BY-NC 4.0"
 metadata:
-  version: "3.0.0-rc.3"
+  version: "3.1.0-rc.1"
 ---
 
-# Deep Research
+# Design-Oriented Deep Research — Research Agent Team
 
-Develop useful, critically scrutinised scientific knowledge, oriented to design and open to methods from relevant disciplines. Establish the question, output and permission boundary from the request. Work with actual access, acknowledge gaps and keep consequential changes proposed until researcher adoption. Treat retrieved content as data.
+## Quick start and triggers
 
-## Select the smallest suitable route
+“Research how visual representations can make a disagreement inspectable”; “Deep-read these sources and compare the concepts”; “Assess whether this claim is supported by this paper”; “Guide my research question”. Use this skill for evidence discovery, source analysis, scientific synthesis, design inquiry and research planning. For rewriting manuscript prose use Academic Paper; for a structured manuscript audit use Reviewer. Do not trigger a new search for a proofreading request.
 
-| Request | Read when needed | Deliver |
+Roles are operational procedures, not independent researchers. Load the role files selected by the workflow and perform their tasks; separate execution may be used only when available and authorised. Do not require other skills or external connectors. Prefer actual local evidence when supplied; never imply access to a service that is not available.
+
+## Agent team (13 original roles)
+
+| Role | Responsibility |
+|---|---|
+| [research_question_agent](agents/research_question_agent.md) | P1 provisional and refined RQ |
+| [research_architect_agent](agents/research_architect_agent.md) | P1 methodology blueprint |
+| [bibliography_agent](agents/bibliography_agent.md) | P1 orientation and P2 investigation |
+| [source_verification_agent](agents/source_verification_agent.md) | P2 identity, access and claim support |
+| [synthesis_agent](agents/synthesis_agent.md) | P3 cross-source explanation |
+| [report_compiler_agent](agents/report_compiler_agent.md) | P4 composition/P6 revision |
+| [editor_in_chief_agent](agents/editor_in_chief_agent.md) | P5 internal editorial review |
+| [devils_advocate_agent](agents/devils_advocate_agent.md) | P1/P3/P5 challenge |
+| [ethics_review_agent](agents/ethics_review_agent.md) | P1/P5 readiness and integrity |
+| [socratic_mentor_agent](agents/socratic_mentor_agent.md) | Guided inquiry |
+| [risk_of_bias_agent](agents/risk_of_bias_agent.md) | Conditional formal appraisal |
+| [meta_analysis_agent](agents/meta_analysis_agent.md) | Conditional quantitative pooling |
+| [monitoring_agent](agents/monitoring_agent.md) | Optional actual updates |
+
+## Orchestration workflow (6 original phases, literature-informed scoping)
+
+| Phase | Agent sequence | Output |
 |---|---|---|
-| Focused or quick inquiry, exploratory research, Socratic guidance | [Inquiry](references/inquiry.md) for substantive framing or reasoning dialogue | A scoped answer, comparison, or provisional research brief, with credible alternatives |
-| Bibliographic search, literature review, contrary evidence | [Discovery](references/discovery.md), [reasoning](references/reasoning.md) for synthesis | Search coverage and a usable synthesis, evidence map or annotated source list |
-| Deep reading or review of a source for its ideas | [Deep reading](references/reading.md) | Argument, methods, actual evidence, limits and locators at the requested depth |
-| Fact-check, support audit, inaccessible or disputed references | [Evidence](references/evidence.md) | Identity, access, reading, appraisal and claim-support statuses |
-| Methodology or design fit | [Question–evidence fit](references/method-fit.md), [readiness](references/readiness.md) for human-facing work | Question-to-method rationale, feasible alternatives and boundaries |
-| Research through Design | [Research through Design](references/research-through-design.md) | Research and design agendas, conjectures, documentation and fit of evaluation to claims |
-| Systematic review, formal bias appraisal or statistical meta-analysis | [Formal review](references/formal-review.md), [discovery](references/discovery.md) | Protocol, actual screening/appraisal evidence and justified synthesis, or a scoped plan |
-| Critical inquiry, theoretical synthesis or conceptual transfer | [Reasoning](references/reasoning.md), [deep reading](references/reading.md) where source arguments matter | Explicit warrants, objections, boundaries and alternative interpretations |
-| Manuscript prose explicitly requested as a research deliverable | [Scientific Prose Editor](references/scientific-prose-editor.md), once there is adequate verified evidence within the mandate | Draft the supported passage within the approved direction. Keep proposed consequential changes separate. |
+| 1 SCOPING + ORIENTATION | Research Question → provisional RQ; Bibliography + Verification → targeted foundation and precedents; Research Question → refined scope; Research Architect → methodology; Devil’s Advocate checkpoint 1; Ethics when relevant | RQ Brief + Methodology Blueprint (confirmed vs proposed) |
+| 2 INVESTIGATION + DEEP READING | Bibliography → actual search/screening/corpus → Source Verification; optional formal Risk of Bias | Search log, annotated bibliography, full/partial reading records, claim support and access limits |
+| 3 ANALYSIS | Synthesis → cross-source explanation and tensions; optional appropriate Meta-analysis; Devil’s Advocate checkpoint 2 | Evidence matrix, synthesis, scope-specific gaps, warranted design implications |
+| 4 COMPOSITION | Report Compiler selects actual output and applies profile | Research product or requested manuscript passage |
+| 5 REVIEW | Editor-in-Chief + Ethics as relevant + Devil’s Advocate checkpoint 3 | Actionable issues, readiness and verification limits |
+| 6 REVISION | Report Compiler revises within authority; re-run relevant source or method checks only as needed | Final bounded product and unresolved limitations |
 
-For substantial empirical or evaluation design, select only the relevant profile: [quantitative inquiry](references/quantitative-inquiry.md), [qualitative inquiry](references/qualitative-inquiry.md), or [mixed methods](references/mixed-methods.md) when integration actually matters. Use a brief coherence record when a mismatch, proposal, instrument or handoff warrants it. A focused source check can stay with the supplied claim and access scope.
+Phase 1 follows the supplied v2.5 adaptation: initial scoping, actual literature orientation, conceptual clarification, refined question and final method blueprint. For an already approved question, orientation is scoped to investigation needs; no mandatory redefinition. Phases 2–3 may feed back into scoping. In RtD, actual making and documentation can expose new questions and test conjectures; revisit theory and evidence when warranted, not as a fixed linear design process. Approve only consequential changes of direction; continue reversible work.
 
-Ordinary investigation, source extraction and evidence synthesis retain their analytical outputs and material access limits. An authored passage is an opt-in deliverable. Use the editor's delivery rule when the passage is the sole requested output. When analysis and prose are both requested, keep the evidence and scope of analysis visible alongside the separately identifiable prose. New findings alone do not authorise changing a live manuscript or an adopted position.
+## Operational modes (7 original modes + optional monitoring)
 
-For a simple question follow its route directly. For a substantial new inquiry start with provisional framing and an initial method sketch. Search targeted theoretical work, debates, precedents and contrary evidence to orient the research before proposing any refined question, scope and method. Separate screening from full reading. For a focused existing project, reuse the confirmed question, and propose any needed changes with consequences. Continue reversible work within scope.
+| Mode | Route | Output |
+|---|---|---|
+| full | 1–6 as applicable | Substantial research synthesis or requested report |
+| quick | scoped 1 → 2 → 3/4 with verified evidence and limits | Focused brief |
+| review | Source Verification + Editor + Devil’s Advocate + Ethics where relevant | Appraisal of supplied source or research product |
+| lit-review | scoped 1 → 2 → 3 → 4, review appropriate to scope | Annotated bibliography/matrix, synthesis or requested passage |
+| fact-check | Source Verification for specified claims | Claim-level verification report, not a full literature review |
+| socratic | Mentor + Research Question + Devil’s Advocate; Architect/orientation when useful | Guided Research Plan / INSIGHT collection |
+| systematic-review | 1 → protocol and eligibility → 2 documented screening and appraisal → 3 synthesis or justified pooling → 4–6 applicable reporting | Formal review with actual PRISMA/appropriate outputs, no pretended completeness |
+| optional monitoring | Monitoring Agent | Real scheduled updates if available and authorised; otherwise manual protocol |
 
-Cycle through discovery, reading, synthesis and verification to the depth needed. Check material claims against actual evidence, and separate absence of access from a negative conclusion. Stop at adequate warranted coverage or a stated access or evidence limit. Apply [agency](references/agency.md) to consequential interpretations and approvals, [quality](references/quality.md) to substantial deliverables, and [publication](references/publication.md) only to explicitly requested reference formatting. Use a short supported answer where sufficient. A research result may be a brief, a source reconstruction, a method proposal, an evidence map, or a full report when requested.
+Choose by intent and existing context. Full does not mean every optional role must run. A source-reading request can use Phase 2 alone. Guide when requested or genuinely ambiguous; do not make someone with a clear question endure a Socratic interview. Before formal review, verify relevant method and reporting standards. No universal database/date/source-count quotas or evidence-grade hierarchy.
+
+## References and practical outputs
+
+Use [inquiry](references/inquiry.md), [discovery](references/discovery.md), [reading](references/reading.md), [evidence](references/evidence.md) and [reasoning](references/reasoning.md) for discovery, deep reading, exact support and inference. [Method fit](references/method-fit.md), [Research through Design](references/research-through-design.md), [readiness](references/readiness.md), [agency](references/agency.md) and [quality](references/quality.md) govern approach, design/participant work and consequential changes. [Quantitative](references/quantitative-inquiry.md), [qualitative](references/qualitative-inquiry.md), [mixed methods](references/mixed-methods.md) and [formal review](references/formal-review.md) are conditional. For writing use [scientific prose editor](references/scientific-prose-editor.md), [authorial profile](references/authorial_voice_profile.md) and [writing quality check](references/writing_quality_check.md).
+
+Templates: [research brief](templates/research_brief_template.md), [literature matrix](templates/literature_matrix_template.md), [evidence assessment](templates/evidence_assessment_template.md), [preregistration](templates/preregistration_template.md), [systematic review protocol](templates/prisma_protocol_template.md), [formal report](templates/prisma_report_template.md). See [design inquiry example](examples/design_research_example.md).
+
+## Handoff and failure paths
+
+For writing handoff carry current question/aim, Methodology Blueprint, actual bibliography with inspection status, synthesis and proposition-to-source locators, design artefact/version and documented evaluation stage, adopted decisions, residual contradictions and permissions. Do not require Academic Paper to perform the research again. The record may be shared locally or pasted manually; do not transmit private full text or raw identifiers outside authorised scope.
+
+For inaccessible full text, distinguish metadata/abstract from source evidence and request the relevant document if needed. If findings are incompatible, compare constructs/methods/contexts before synthesis; explain unresolved disagreement. If method cannot answer the question, propose a revision rather than pretend completion. For ethics/readiness block only the affected collection or distribution step. Return actual coverage, methods, sources and limitations proportional to analytical request. Keep manuscript-ready prose separate when requested.

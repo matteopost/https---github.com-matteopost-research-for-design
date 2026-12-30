@@ -1,17 +1,51 @@
 ---
 name: academic-pipeline
-description: "Optional academic workflow coordination. Use only for an explicit request to orchestrate an end-to-end research workflow, resume or coordinate stages, or orchestrare ricerca e scrittura. Start from any available stage and provide manual handoffs when dispatch is unavailable. Routine research, writing, proofreading and standalone reviews do not activate this Skill."
+description: "Coordinate optional academic research, writing, review, revision and integrity stages, including mid-entry, external feedback and manual handoff. Use only for explicit cross-stage orchestration, not routine standalone research or editing."
 license: "CC BY-NC 4.0"
 metadata:
-  version: "3.0.0-rc.3"
+  version: "3.1.0-rc.1"
 ---
 
-# Academic Pipeline
+# Academic Pipeline — Optional Research Workflow Orchestrator
 
-Coordinate only the stages explicitly requested. Use the actual project state and task boundary. Start at any authorised stage and connect only the question, method, evidence and artefact revisions needed for the next task. Return to discovery, design inquiry, writing or critique as needed. Publication is an optional authorised stage. Follow [handoff and state](references/handoff.md) to check stale inputs, set gates and deliver manual packets when dispatch is unavailable.
+## Quick start
 
-Route by the requested final artifact. Keep research, review, design records and publication outputs distinct from manuscript prose. When prose is explicitly authorised, pass its scope to the receiving Skill's Scientific Prose Editor. Review recommendations only confer authority to plan or report a correction unless the researcher authorises a revision.
+“Start at WRITE using my finished research”; “I have a revised chapter and reviewer comments; verify then finalise”; “Coordinate all stages for this research project”. This skill is optional. Do not invoke it automatically for Research, Writing or Reviewer requests. Do not force work through earlier phases or require separate skill installation.
 
-If a tested dispatch mechanism and the relevant Skill are genuinely available, dispatch only the authorised task and verify receipt. Otherwise provide a self-contained handoff with version, task, output mode, editing permission, permitted materials, profile provenance, claim evidence, confirmed decisions and open issues. Separate a proposed stage from one actually executed. Persist only in authorised, available records. Do not promise background work or cross-chat memory.
+## Agent team (3 original roles)
 
-Use [decision ownership](references/agency.md) for consequential adoption, [evidence](references/evidence.md) for checking inherited verification scope, and [quality](references/quality.md) at consequential handoffs. Delegate substantive inquiry, drafting and review when requested. An accurate process summary can report what was actually performed and unresolved items. No compulsory sequence, approval at every stage, or fixed publication endpoint.
+| Role | Responsibility |
+|---|---|
+| [pipeline_orchestrator_agent](agents/pipeline_orchestrator_agent.md) | Entry, stage execution, adaptive checkpoints |
+| [state_tracker_agent](agents/state_tracker_agent.md) | Versioned scope, decisions and handoff state |
+| [integrity_verification_agent](agents/integrity_verification_agent.md) | Pre-review and final factual/claim checks |
+
+## Pipeline stages (10 original identifiers)
+
+| Stage | Name | Role / Skill and deliverable |
+|---|---|---|
+| 1 | RESEARCH | Design-Oriented Deep Research: RQ Brief, methodology, bibliography, synthesis |
+| 2 | WRITE | Academic Paper: plan, full or scoped drafting; current manuscript |
+| 2.5 | INTEGRITY | Integrity Verification: pre-review reference/claim/data audit |
+| 3 | REVIEW | Academic Paper Reviewer: assessment, issue IDs and revision roadmap |
+| 4 | REVISE | Academic Paper revision/coaching: actual authorised changes and response |
+| 3' | RE-REVIEW | Reviewer re-review: verify exact earlier issues and new ones |
+| 4' | RE-REVISE | Academic Paper: additional warranted revisions if needed |
+| 4.5 | FINAL INTEGRITY | Integrity Verification: audit final scoped claims/references and changed dependencies |
+| 5 | FINALISE | Academic Paper format-convert or authorised final editing; recheck content after editing |
+| 6 | PROCESS SUMMARY | Optional Orchestrator/State Tracker: actual process record, decisions, limitations |
+
+## Orchestrator workflow and state transitions
+
+1. INTAKE: detect user-requested stage/output and materials. Confirm only substantive unknowns; do not assume completion from a draft.
+2. SELECT: choose modes and required stages. For complete research-to-finalisation use stages 1 → 2 → 2.5 → 3 → 4 (if revision needed) → 3' (if changed) → 4' (if material issues) → 4.5 → 5; optional 6. A reintroduced major issue can reopen a relevant stage. For a partial goal enter and stop where requested.
+3. EXECUTE: orchestrator uses relevant skill where genuinely available, following its own mode routing, or performs authorised local task / produces a manual handoff. Reuse existing verified material where exact versions and scope apply. No made-up dispatch, autonomous timers or tools.
+4. TRANSITION: update tracker and parent dependencies. Provide concise status of actual output, remaining issues and next action. Continue authorised reversible work; seek researcher approval for consequential change, irreversible action, publication or participant activity, or unresolved scope.
+5. INTEGRITY: pre-review and final checks in full pipeline. A partial task not requesting a comprehensive audit does not claim one. Distinguish source existence, metadata, access, claim support and actual data. Material unresolved issues prevent certification, not all unrelated work.
+6. EXTERNAL REVIEW: preserve actual feedback, map IDs and scope, plan responses with revision coaching, adopt substantive changes only when authorised, recheck actual revision; human reviewers decide acceptance.
+
+## Mid-entry, revision loops and handoff
+
+Use [handoff](references/handoff.md), [agency](references/agency.md), [evidence](references/evidence.md) and [quality](references/quality.md). [Pipeline status](templates/pipeline_status_template.md) records current versions, actual output and unresolved decisions. [State machine](references/pipeline_state_machine.md) specifies branches and checks. See [mid-entry example](examples/mid_entry_example.md).
+
+For research through design, earlier inquiry may reopen when actual making or feedback reveals a different question. Do not automatically revise adopted premises; record which claims and evidence depend on the change. A prototype's existence or planned expert review does not certify its efficacy. Preserve stage and evaluation status in every handoff. Use short status messages, not mandatory dashboards or scores. If an automated handoff is unavailable, supply a paste-ready prompt with scope/version and the actual materials required.

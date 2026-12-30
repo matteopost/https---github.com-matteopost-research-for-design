@@ -1,0 +1,12 @@
+# Contextual Humanizer and final writing quality check
+
+Adapted in purpose from [Humanizer](https://github.com/blader/humanizer) (Siqi Chen; MIT). The authorial profile and claim integrity take priority. Use this at the final editing pass only, or directly for a specific humanisation request. Treat patterns as diagnostic prompts, not banned tokens; do not score authorship or attempt detector evasion. Do not deliberately introduce errors, fake personality or artificial irregularity.
+
+1. Content: remove inflated significance, sales language, unsupported broad trends, borrowed or vague authority, empty “broader implications”, stock gap claims, speculative outcomes and shallow participial clauses implying analysis that was never done. Retain warranted claims and qualifiers.
+2. Logic: address false binaries, theatrical contrast, rhetorical staging, repeated negative parallel constructions, unnecessary enumeration/triads, invented objections and metaphors that obscure mechanism. Preserve distinctions that are necessary.
+3. Language: examine vague actors, nominalisation, noun stacks, needless substitutions for “is”, repeated synonym cycling, stock AI vocabulary, vague verbs, repeated syntactic starts, formulaic transition phrases and overlong chains of clauses. Use direct subjects, stable terms and precise verbs. Keep technical vocabulary where it bears meaning.
+4. Rhythm and layout: remove gratuitous emphasis, excessive dashes or semicolons when they impede reading, decorative headings, dramatic fragments, redundant recap, unnecessary formatting, chatbot salutations, disclaimers, conversational follow-ups and meta-narration. Do not mechanically force variation or eliminate legitimate punctuation.
+5. Evidence and assertion: remove no warranted hedge; avoid redundant hedging and unsupported certainty. Preserve citations/locators and attribution; no extra information, cases, quantities, references or research results from a style pass.
+6. Reread against the pre-edit version: every affected claim, causal relation, actor, number, condition, scope, uncertainty, cited support and adopted position remains intact. If improved explanation would require new evidence, flag separately rather than silently filling the gap.
+
+Return the final text only unless requested otherwise or a material concern must be separated. In format-only and proofreading tasks restrict changes to permitted operations.
