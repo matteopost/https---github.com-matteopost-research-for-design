@@ -3,7 +3,7 @@ name: academic-paper-reviewer
 description: "Critique a scientific manuscript, thesis chapter, proposal, design research or methodology. Use for review my paper, critique, manuscript audit, methodology review, verification of revisions or guided review. Produces grounded critical assessments and actionable revisions, not automatic rewriting."
 license: "CC BY-NC 4.0"
 metadata:
-  version: "3.1.0-rc.3"
+  version: "3.1.0-rc.4"
 ---
 
 # Academic Paper Reviewer — Multi-Perspective Review Team
@@ -26,6 +26,61 @@ metadata:
 Execute selected role procedures in the current session; independent execution if genuinely available and authorised may be used, but the result is an AI-assisted internal critical assessment, not human peer review.
 
 ## Orchestration workflow (3 phases)
+
+### Workflow at a glance
+
+The diagram is a reading aid for the existing adaptive workflow. Bracketed names refer to the role files above; conditional branches run only when applicable and authorised. The detailed phase, mode and gate rules below govern execution. A skipped phase or unresolved dependency is not a passed check.
+
+```text
+REQUEST: critique a manuscript or verify a revision
+     |
+=== P0: FIELD ANALYSIS ===
+     |
+     +-> [field_analyst_agent] -> Reviewer Configuration
+     |   Discipline(s), question, actual stage, version, scope, access
+     |   Select critical dimensions across existing lenses
+     |
+=== P1: MULTI-PERSPECTIVE REVIEW ===
+     |
+     +-> [eic_agent] -> Scientific Purpose / Editorial Assessment
+     |   Actual contribution and overall coherence
+     |
+     +-> [methodology_reviewer_agent] -> Methodology Report
+     |   Question, evidence, actual study/design stage, inference
+     |
+     +-> [domain_reviewer_agent] -> Domain Report
+     |   Theory, conceptual grounding, sources and transfer
+     |
+     +-> [perspective_reviewer_agent] -> Perspective Report
+     |   Interdisciplinary, communication-design, situated implications
+     |
+     +-> [devils_advocate_reviewer_agent] -> Adversarial Report
+         Strongest consequential alternative and discriminating evidence
+     |
+     |   Full mode: five lenses; select only relevant lenses otherwise
+     |
+=== P2: EDITORIAL SYNTHESIS ===
+     |
+     +-> [editorial_synthesizer_agent] -> Assessment + Revision Roadmap
+     |   Merge duplicate symptoms; retain actual disagreements
+     |   Issue IDs, critical dimension, location, evidence, consequence
+     |   Repair role, criterion and assessment status
+     |
+     |-- Guided mode -> researcher discussion of material choices
+     |-- Review only -> assessment (no automatic rewrite)
+     |-- Authorised writing handoff -> actual revision in Academic Paper
+     |
+     v
+REQUESTED REVIEW / ROADMAP + limitations
+
+RE-REVIEW ROUTE (actual revised manuscript required)
+     |
+     +-> P0: earlier issue IDs + old/new versions
+     +-> P1: EIC + affected lens(es) -> verify actual correction
+     +-> P2: revision response checklist
+         |-- Resolved -> updated assessment
+         +-- Residual / new issue -> targeted recommendation
+```
 
 | Phase | Roles | Output |
 |---|---|---|

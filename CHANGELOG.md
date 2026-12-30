@@ -1,5 +1,11 @@
 # Migration record
 
+## All four skills v3.1.0-rc.4 — workflow presentation
+
+- Added human-readable vertical text diagrams to the existing orchestration sections of all four SKILL.md files, using the original upstream visual convention but only this fork's current agent names, stages, handoffs, checks, conditional activation and iteration routes.
+- Kept the entire existing operational prose, phase and mode tables, quality gates, role files, templates, profiles, references and scientific safeguards unchanged. The diagrams are a reading aid, not new instructions or a requirement to execute every role.
+- Rebuilt all four packages, bumped release metadata, and extended the structural validator to check that the diagrams reference exactly the existing agent set and preserve phase/stage identifiers. No behavioural test is claimed.
+
 ## Main three skills v3.1.0-rc.3
 
 - Consolidated the authorial calibration into one integrated profile: five dimensions plus the Humanizer-informed final contextual diagnostic. The existing final writing-quality reference is now a short execution adapter to that profile. No replacement style, detector optimisation, claim changes or private examples. Research and Reviewer use the same byte-identical authorial protocol; explicit researcher preferences override generic defaults within integrity constraints.

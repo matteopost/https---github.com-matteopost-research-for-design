@@ -3,7 +3,7 @@ name: academic-pipeline
 description: "Coordinate optional academic research, writing, review, revision and integrity stages, including mid-entry, external feedback and manual handoff. Use only for explicit cross-stage orchestration, not routine standalone research or editing."
 license: "CC BY-NC 4.0"
 metadata:
-  version: "3.1.0-rc.1"
+  version: "3.1.0-rc.4"
 ---
 
 # Academic Pipeline — Optional Research Workflow Orchestrator
@@ -36,6 +36,76 @@ metadata:
 | 6 | PROCESS SUMMARY | Optional Orchestrator/State Tracker: actual process record, decisions, limitations |
 
 ## Orchestrator workflow and state transitions
+
+### Workflow at a glance
+
+The diagram is a reading aid for the existing adaptive workflow. Bracketed names refer to the role files above; conditional branches run only when applicable and authorised. The detailed phase, mode and gate rules below govern execution. A skipped phase or unresolved dependency is not a passed check.
+
+```text
+EXPLICIT PIPELINE REQUEST
+     |
+     +-> [pipeline_orchestrator_agent]
+     |   Detect requested entry/exit, materials, scope and permission
+     +-> [state_tracker_agent]
+     |   Versions, completed work, decisions and pending dependencies
+     |
+     |   Enter at any selected stage; stop at requested exit.
+     |   Update tracker after actual stage outputs.
+     |
+=== STAGE 1: RESEARCH ===
+     |
+     +-> Design-Oriented Deep Research -> RQ / Evidence / Synthesis
+     |
+=== STAGE 2: WRITE ===
+     |
+     +-> Academic Paper -> Current Manuscript
+     |
+=== STAGE 2.5: INTEGRITY (PRE-REVIEW) ===
+     |
+     +-> [integrity_verification_agent] -> Scoped Claim/Evidence Audit
+     |   Material issue -> affected role/stage -> recheck or blocked
+     |
+=== STAGE 3: REVIEW ===
+     |
+     +-> Academic Paper Reviewer -> Issues + Revision Roadmap
+     |
+     |-- No material revision needed ---------------------> 4.5
+     |
+=== STAGE 4: REVISE (IF WARRANTED) ===
+     |
+     +-> Academic Paper -> Authorised Revision / Response
+     |
+=== STAGE 3': RE-REVIEW (IF CHANGED) ===
+     |
+     +-> Academic Paper Reviewer -> Actual Issue Re-verification
+     |-- No unresolved material issue --------------------> 4.5
+     |
+=== STAGE 4': RE-REVISE (IF NEEDED) ===
+     |
+     +-> Academic Paper -> Additional Authorised Repair
+     |   Changed dependencies -> check affected issue again (3')
+     |
+=== STAGE 4.5: FINAL INTEGRITY ===
+     |
+     +-> [integrity_verification_agent] -> Final Scoped Audit
+     |   Unresolved material issue -> needed prior work / blocked
+     |
+=== STAGE 5: FINALISE ===
+     |
+     +-> Academic Paper -> Requested Text/File + Post-edit Fidelity
+     |
+=== STAGE 6: PROCESS SUMMARY (OPTIONAL) ===
+     |
+     +-> [pipeline_orchestrator_agent] + [state_tracker_agent]
+         Actual process, decisions and residual limitations
+     |
+     v
+REQUESTED EXIT
+
+At any stage: unavailable skill -> authorised local work or manual handoff
+              consequential decision -> researcher approval
+              stale version -> recheck only dependent work
+```
 
 1. INTAKE: detect user-requested stage/output and materials. Confirm only substantive unknowns; do not assume completion from a draft.
 2. SELECT: choose modes and required stages. For complete research-to-finalisation use stages 1 → 2 → 2.5 → 3 → 4 (if revision needed) → 3' (if changed) → 4' (if material issues) → 4.5 → 5; optional 6. A reintroduced major issue can reopen a relevant stage. For a partial goal enter and stop where requested.

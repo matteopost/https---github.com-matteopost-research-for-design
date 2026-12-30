@@ -3,7 +3,7 @@ name: academic-paper
 description: "Draft, edit, proofread, plan or revise academic papers, thesis chapters and design research. Includes citation checks, abstracts, formatting and feedback coaching. Use for scientific writing, correggi il testo, revisione, and academic editing. Standalone; discovery-only research and manuscript audit have dedicated skills."
 license: "CC BY-NC 4.0"
 metadata:
-  version: "3.1.0-rc.3"
+  version: "3.1.0-rc.4"
 ---
 
 # Academic Paper — Scientific Writing Agent Team
@@ -34,6 +34,101 @@ The short role names below are aliases for the linked agent files. Load the role
 | Formatter — [formatter_agent](agents/formatter_agent.md) | P7 only for required format, file or venue-specific presentation; does not initiate a rewrite. |
 
 ## Orchestration workflow (8 phases)
+
+### Workflow at a glance
+
+The diagram is a reading aid for the existing adaptive workflow. Bracketed names refer to the role files above; conditional branches run only when applicable and authorised. The detailed phase, mode and gate rules below govern execution. A skipped phase or unresolved dependency is not a passed check.
+
+```text
+REQUEST: write, edit, plan or revise a scientific text
+     |
+=== P0: CONTEXTUAL UNDERSTANDING ===
+     |
+     +-> [intake_agent] -> Configuration + selected route
+     |   Scope, version, approved direction, permission, voice
+     |   [socratic_mentor_agent] if guidance / author decision needed
+     |
+     |-- Local edit -> P4 -> scoped P7 -> TEXT (no research/review)
+     |-- Format only -> [formatter_agent] -> FILE (no rewrite)
+     +-- Substantive writing route (reuse valid prior work)
+     |
+=== P1: SCIENTIFIC INVESTIGATION ===
+     |
+     +-> [literature_strategist_agent] -> Evidence Map
+     |   Deep reading; exact locators, scope, warrants and limits
+     +-> [citation_compliance_agent] if support/identity disputed
+     |
+     ** G1: SCIENTIFIC FOUNDATION **
+     |
+=== P2: SCIENTIFIC REASONING ===
+     |
+     +-> [argument_builder_agent] -> Argument Plan
+     |   Concepts, mechanisms, relationships, alternatives, conjectures
+     +-> [peer_reviewer_agent] if consequential central inference
+     |
+     |   LOOP A: SCIENTIFIC DEVELOPMENT
+     |   Missing evidence -> P1 (Literature + Citation as needed)
+     |   Weak warrant -> Argument Builder -> recheck inference
+     |   Consequential decision -> Socratic Mentor / Intake
+     |   Sound scoped reasoning -> P3 (or P4 if structure valid)
+     |
+=== P3: KNOWLEDGE AND ARGUMENT ARCHITECTURE ===
+     |
+     +-> [structure_architect_agent] -> Outline / Passage Architecture
+     +-> [argument_builder_agent] -> Sequence and inference check
+     |
+     ** G2: ARGUMENTATIVE VALIDITY (P2/P3 as applicable) **
+     |
+=== P4: AUTHORIAL COMPOSITION ===
+     |
+     +-> [draft_writer_agent] -> Draft / Revised Passage
+     |   Integrated authorial profile + appropriate writing functions
+     +-> [visualization_agent] when needed for scientific visuals
+     |
+     |   LOOP B: ARGUMENT AND COMPOSITION (substantive work)
+     |   [argument_builder_agent] checks draft against Argument Plan
+     |   Structural defect -> P3 -> Draft Writer -> recheck
+     |   Reasoning defect -> P2 -> Draft Writer -> recheck
+     |   Expression defect -> Draft Writer -> recheck
+     |   Unsupported claim -> Loop A, scoped to that claim
+     |
+     ** G3: SCIENTIFIC DISCOURSE **
+     |
+=== P5: SCIENTIFIC CONSISTENCY ===
+     |
+     +-> P5a [citation_compliance_agent] -> Checked Claim/Reference Report
+     |   Unresolved support -> Literature Strategist (if authorised)
+     |   Claim correction -> Draft Writer (if authorised) -> recheck
+     +-> P5b [abstract_bilingual_agent] only if requested/required
+         -> Abstract once relevant draft is stable; recheck if changed
+     |
+     ** G4: EVIDENCE INTEGRITY **
+     |
+=== P6: CRITICAL REVISION ===
+     |
+     +-> [peer_reviewer_agent] -> Issues with location and criterion
+     |
+     |   LOOP C: SCIENTIFIC VALIDATION AND REVISION
+     |   Interacting/external issues -> [revision_coach_agent]
+     |   -> Responsible role(s): Loop A/B or other targeted repair
+     |   -> [draft_writer_agent] for authorised text repairs
+     |   -> [citation_compliance_agent] on affected support
+     |   -> [peer_reviewer_agent] re-verifies exact issue
+     |   -> Repeat only if actionable; return to affected G1-G4
+     |   -> Resolved / explicitly bounded or blocked
+     |
+=== P7: AUTHORIAL REFINEMENT ===
+     |
+     +-> [draft_writer_agent] -> Final text, scoped fidelity
+     |   Integrated Humanizer diagnostic only within style permission
+     +-> [citation_compliance_agent] if source/claim links affected
+     +-> [formatter_agent] only for requested format/file
+     |
+     ** G5: AUTHORIAL QUALITY **
+     |
+     v
+REQUESTED OUTPUT + material limitations if needed
+```
 
 Four interconnected processes: understand and investigate (P0–P1); develop knowledge (P2–P3); construct scientific discourse (P4–P5); refine and validate (P6–P7). This is an adaptive sequence, not a production line. Build reasoning before designing a new structure. A researcher-approved existing structure remains in force unless authorised to change. Scientific integrity, intellectual identity, authorial voice, collaborative agency, critical reasoning and Research through Design govern every relevant phase.
 

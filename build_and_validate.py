@@ -9,7 +9,7 @@ EXPECTED={
  'academic-paper-reviewer':(7,3,5),
  'academic-pipeline':(3,10,0),
 }
-VERSIONS={name: "3.1.0-rc.1" if name=="academic-pipeline" else "3.1.0-rc.3" for name in EXPECTED}
+VERSIONS={name: "3.1.0-rc.4" for name in EXPECTED}
 def require(test, label):
     if not test: raise AssertionError(label)
 def package(root):
@@ -38,6 +38,23 @@ def main():
             s=p.read_text()
             for h in ('## Role definition','## Input','## Procedure','## Output and handoff','## Quality gate and failure path'):
                 require(h in s,f'{p.name}: {h}')
+        # Readability diagrams summarise, but do not replace, operational tables.
+        blocks=re.findall(r'### Workflow at a glance\n\n.*?\n\n```text\n(.*?)\n```',text,re.S)
+        require(len(blocks)==1,f'{name}: one workflow diagram')
+        diagram=blocks[0]
+        require(set(re.findall(r'\[([a-z_]+_agent)\]',diagram))=={p.stem for p in agents},
+                f'{name}: diagram agent identities')
+        expected_stages={
+            'academic-paper':[f'P{i}' for i in range(8)],
+            'design-oriented-deep-research':[f'P{i}' for i in range(1,7)],
+            'academic-paper-reviewer':[f'P{i}' for i in range(3)],
+            'academic-pipeline':["STAGE "+x for x in ("1","2","2.5","3","4","3'","4'","4.5","5","6")],
+        }[name]
+        stages=re.findall(r'^=== ([^:]+):',diagram,re.M)
+        require(stages==expected_stages,f'{name}: diagram stage identifiers {stages}')
+        if name=='academic-paper':
+            require(re.findall(r'\*\* (G[1-5]):',diagram)==[f'G{i}' for i in range(1,6)],'paper diagram gates')
+            require(re.findall(r'LOOP ([ABC]):',diagram)==['A','B','C'],'paper diagram loops')
         for p in root.rglob('*.md'):
             for target in re.findall(r'\]\(([^ )]+)\)',p.read_text()):
                 if target.startswith(('https://','http://','#','mailto:')):continue

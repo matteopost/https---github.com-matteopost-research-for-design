@@ -3,7 +3,7 @@ name: design-oriented-deep-research
 description: "Investigate scientific questions, conduct literature orientation, deep reading, literature synthesis, evidence verification, methodology, research through design and research planning. Use for deep research, literature review, fact-check, systematic review or guided research. Standalone and independent from writing."
 license: "CC BY-NC 4.0"
 metadata:
-  version: "3.1.0-rc.3"
+  version: "3.1.0-rc.4"
 ---
 
 # Design-Oriented Deep Research — Research Agent Team
@@ -33,6 +33,76 @@ Roles are operational procedures, not independent researchers. Load the role fil
 | [monitoring_agent](agents/monitoring_agent.md) | Optional actual updates |
 
 ## Orchestration workflow (6 original phases, literature-informed scoping)
+
+### Workflow at a glance
+
+The diagram is a reading aid for the existing adaptive workflow. Bracketed names refer to the role files above; conditional branches run only when applicable and authorised. The detailed phase, mode and gate rules below govern execution. A skipped phase or unresolved dependency is not a passed check.
+
+```text
+REQUEST: investigate a question, read sources or synthesise evidence
+     |
+     +-- Focused task -> only the selected phases / mode
+     +-- New full inquiry -> P1
+     |
+=== P1: SCOPING + ORIENTATION ===
+     |
+     +-> [research_question_agent] -> Provisional Question
+     +-> [bibliography_agent] + [source_verification_agent]
+     |   Targeted literature, definitions, precedents, evidence limits
+     +-> [research_question_agent] -> Refined Scope
+     +-> [research_architect_agent] -> Methodology Blueprint
+     +-> [devils_advocate_agent] -- CHECKPOINT 1
+     |   Question, scope, alternative and method fit
+     +-> [ethics_review_agent] if relevant
+     |
+     |   Consequential change -> researcher decision
+     |   Already approved question -> reuse; no repeated interview
+     |   [socratic_mentor_agent] only for guided inquiry
+     |
+=== P2: INVESTIGATION + DEEP READING ===
+     |
+     +-> [bibliography_agent] -> Corpus + Reading Records
+     |   Orientation / targeted / analytical / whole-work reading
+     |   Actual search, coverage, locators, source vs interpretation
+     +-> [source_verification_agent] -> Identity, access, claim support
+     +-> [risk_of_bias_agent] only for relevant formal appraisal
+     |
+     |   Disputed reading -> targeted rereading -> verification
+     |   Missing source -> access limitation (not an invented full read)
+     |
+=== P3: ANALYSIS ===
+     |
+     +-> [synthesis_agent] -> Synthesis + Evidence Matrix
+     |   Concepts, mechanisms, disagreement, scoped gaps, RtD insight
+     +-> [meta_analysis_agent] only if pooling is justified
+     +-> [devils_advocate_agent] -- CHECKPOINT 2
+     |
+     |   Weak evidence -> P2 (affected claim)
+     |   Question / method mismatch -> P1 (within authority)
+     |   Sound synthesis -> P4
+     |
+=== P4: COMPOSITION ===
+     |
+     +-> [report_compiler_agent] -> Requested Research Product
+     |   Substantive explanation; integrated authorial profile
+     |
+=== P5: REVIEW ===
+     |
+     +-> [editor_in_chief_agent] -> Editorial Issues
+     +-> [ethics_review_agent] as relevant
+     +-> [devils_advocate_agent] -- CHECKPOINT 3
+     |
+=== P6: REVISION ===
+     |
+     +-> [report_compiler_agent] -> Bounded Final Product
+     |   Re-run only affected source/method/synthesis checks
+     |
+     v
+REQUESTED RESEARCH OUTPUT + actual coverage + unresolved limitations
+     |
+     +-- [monitoring_agent] only for requested optional updates
+     +-- Writing handoff if requested (claim IDs, locators, decisions)
+```
 
 | Phase | Agent sequence | Output |
 |---|---|---|
