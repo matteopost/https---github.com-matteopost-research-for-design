@@ -1,5 +1,14 @@
 # Migration record
 
+## Main three skills v3.1.0-rc.3
+
+- Consolidated the authorial calibration into one integrated profile: five dimensions plus the Humanizer-informed final contextual diagnostic. The existing final writing-quality reference is now a short execution adapter to that profile. No replacement style, detector optimisation, claim changes or private examples. Research and Reviewer use the same byte-identical authorial protocol; explicit researcher preferences override generic defaults within integrity constraints.
+- Deepened Argument Builder and Research Synthesis with eight selectable reasoning operations: conceptual, mechanism, relational/system, comparative, critical, abductive, generative and reflexive. Each has a trigger, intellectual operation, actual evidence requirement and bounded product, not mandatory labels or paragraph formulas. Expanded Draft Writer and Report Compiler around seven writing functions. Keep the intellectual result visible without displacing legitimate source-led analysis.
+- Deepened reading with orientation, targeted evidence, analytical deep reading and whole-work coverage. Distinguish access from inspection, reconstruct the author's intellectual work with exact locators and context, separate source position from reader interpretation and design implication; compare evidence without flattening disciplinary tensions.
+- Strengthened Research through Design through an explicit epistemic dependency map: theoretical ground, requirement, conjecture, materialisation, observation, interpretation and contribution. Keep actual stage, provenance, method and transfer limits; actual making can reopen specific theory/conjecture dependencies, not certify external outcomes.
+- Strengthened internal and dedicated Reviewer with five diagnostic dimensions and responsible repair-role assignment using existing lenses and original issue IDs. A fluent draft does not compensate for an unsupported inference. No new agents, forced categories, or scoring system. The rc.2 eight-phase workflow, three loops, five gates and nine modes remain intact.
+- Updated existing evidence, synthesis and review handoffs, templates, structural validation and synthetic expected-behaviour cases. All three main skills are bumped to rc.3. Pipeline source and ZIP remain unchanged at rc.1. Live Claude comparison and researcher acceptance are still open; no actual thesis text, private author samples or supervisor feedback have been committed.
+
 ## Academic Paper v3.1.0-rc.2
 
 - Reordered scientific reasoning before new structure; retained the 12 original role files, 8 phases and 9 modes. Each phase specifies primary, conditional, verification and repair roles.

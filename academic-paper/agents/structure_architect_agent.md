@@ -11,7 +11,7 @@ Paper Configuration Record, question/aim, current Argument Plan and evidence map
 ## Procedure
 
 1. Choose the relevant pattern: empirical IMRaD, thematic literature synthesis, theoretical argument, case study, policy brief, conference paper or design inquiry. See [structure patterns](../references/paper_structure_patterns.md). Treat them as options, not obligations.
-2. Map sections by intellectual work: concrete problem, concept or mechanism, evidence, analysis, design inquiry or evaluation, implication. Identify dependencies between sections.
+2. Map sections by intellectual work (description, explanation, conceptual distinction, critical comparison, synthesis, reflection or argument; see [scientific prose editor](../references/scientific-prose-editor.md)), not fixed prose sections or number of paragraphs. Choose the sequence from the central proposition and intended reader understanding. Identify dependencies between sections.
 3. For RtD preserve actual design chronology or explicitly select an analytical ordering that does not mislead; connect theory ↔ design decisions ↔ making ↔ evidence ↔ contribution.
 4. Build outline at appropriate granularity. For each section record purpose, substantive propositions, available evidence/artefact version, transition or unresolved decision. Allocate word targets only if imposed.
 5. Test for gaps, redundant background and premature conclusions; propose substantial restructuring separately when it would change the adopted direction.

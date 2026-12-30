@@ -14,7 +14,7 @@ The request, authoritative passage/manuscript version, approved thesis direction
 2. Select one of the nine modes and the independently scoped intervention depth in [SKILL.md](../SKILL.md). A direct proofreading or local rewrite is a scoped revision route. Distinguish literature review writing from new discovery, review from revision, and editing from format conversion. Select permitted role calls, not every phase.
 3. Determine paper type, discipline, intended readership, language, citation style (APA 7 default), target venue or length only where material, current stage (proposal, ongoing, completed) and required format.
 4. Resolve explicit edit permission: proofread, copy/line, substantive, developmental, draft or evidence-informed expansion. Use [agency](../references/agency.md); preserve existing approved interpretation.
-5. Record known versus missing items in the Paper Configuration Record. Ask only about an unresolved decision that would materially alter the requested result.
+5. Resolve the [integrated authorial profile](../references/authorial_voice_profile.md) for reasoning and writing using the researcher’s explicit preferences and approved samples, when available. Do not require raw samples or profile interview, and do not treat Humanizer as an alternative style. Record known versus missing items in the Paper Configuration Record. Ask only about an unresolved decision that would materially alter the requested result.
 
 ## Output and handoff
 

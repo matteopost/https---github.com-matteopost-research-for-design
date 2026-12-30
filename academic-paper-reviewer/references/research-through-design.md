@@ -57,3 +57,23 @@ Specify recruitment, construct coverage, conditions, analysis, uncertainty and p
 Research develops questions, precedent readings, design conjectures, documentation and fit-for-purpose evaluations. Writing articulates actual process, artefacts and findings within the authorial mandate, marking planned work and limits accurately. Reviewer tests the inference from work to contribution and from evaluation to claim, checks provenance and readiness, and identifies corrective evidence. The researcher's framing and linguistic/intellectual authorial choices guide context and articulation. New interpretations, requirements and design commitments remain proposed until confirmed. The profile supports challenge and iteration.
 
 For a consequential choice, connect the question and theory or precedent to the conjecture, versioned artefact, comparison, observations, alternative readings, and any revised question or design. Use cross-links as needed. Failed making or contradictory results can motivate revisions and learning without a deployment claim. Distinguish the claim about how a representation encodes distinctions from how anyone actually interprets or acts on it. Track information asymmetries, likely effects of error, and conditions of interpretation. Choose evaluation criteria before fitting conclusions to results. Retain the artefact version and criterion examined, and preserve earlier findings for that version when a version changes.
+
+## Trace learning through making
+
+When the research contribution depends on making or examining an artefact, reconstruct the relationship between theory, design action and actual evidence at the granularity required by the claim:
+
+| Record / epistemic position | What must be distinct | Permitted conclusion |
+|---|---|---|
+| Theoretical ground | Inspected concept, precedent or situated problem with actual provenance. | What the source or context warrants; not proof of a proposed design. |
+| Design requirement | A proposed criterion or constraint and its rationale, including competing requirements and who adopted it. | Reasoned design need, not established empirical effect. |
+| Conjecture | Proposed operating mechanism, conditions and alternative implementation/explanation. | Hypothesis or proposition to be investigated. |
+| Materialisation | Actual version, configuration, interaction, process or explicit hypothetical scenario; authorship and provenance. | What was actually made, represented or technically checked. |
+| Observation | Actual trace, critique, interaction, breakdown or result with setting, method and version. | What was observed under those conditions. No reconstruction of missing data. |
+| Interpretation | Warrant from observation to the epistemic question; uncertainty, counterinstance, alternatives. | A bounded inference or reflective insight, distinct from observation itself. |
+| Knowledge contribution | Situated insight, generative principle/concept, method, artefact-mediated question or warranted explanation; relation to prior knowledge, scope of transfer and author approval. | The knowledge the actual inquiry supports, not automatic novelty, applicability or deployment. |
+
+This chain is a dependency map, not an obligatory chronology or set of headings. An observation can reopen a theory or conjecture; a changed question can require different evidence. Preserve prior records and recheck only dependent claims when a design or interpretation changes. A theoretical claim that informed an artefact remains distinct from reflection produced through its making and from effects established by an evaluation.
+
+For research about design or research informing design, do not pretend materials were made or knowledge emerged through making. For ongoing inquiry, write intended evaluation prospectively and explain what that method could reveal, not what it “showed”. Compare the artefact’s intended function, observed attributes and interaction, expert critique, and affected actors' interpretation or practice separately. A representation may encode a spatial distinction without users noticing it; users may notice it without agreeing to it; agreement does not itself establish a legal or institutional right. Each transition warrants its own inquiry and evidence. This hypothetical distinction is an analytical example, not a result.
+
+For transfer, state what conditions are shared, what differs, why a design mechanism or insight may be generative elsewhere and what remains to be studied. Do not treat a research instrument, a useful artefact or an untested device as proof of the substantive societal contribution. A conceptual or methodological contribution may be warranted even if wider implementation is not established.

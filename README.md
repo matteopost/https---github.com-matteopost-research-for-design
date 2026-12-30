@@ -1,25 +1,33 @@
-# Design-oriented academic research skills — Academic Paper v3.1.0-rc.2
+# Design-oriented academic research skills — v3.1.0-rc.3
 
 Independent Claude-compatible skill packages. This noncommercial adaptation goes back to the original Academic Research Skills multi-role architecture while retaining the scientific safeguards and design-research improvements developed in v3.0. Academic Paper and Design-Oriented Deep Research are the main skills; use Reviewer when critique is required. Pipeline remains optional.
 
 | Package | Original structure restored | Main use |
 |---|---|---|
-| [Academic Paper](academic-paper.zip) | 12 roles, 8 phases, 9 modes, 3 iterative loops and 5 quality gates (rc.2) | Thesis/paper drafting, rewriting, proofreading, feedback, citation/format checks |
-| [Design-Oriented Deep Research](design-oriented-deep-research.zip) | 13 roles, 6 phases, 7 modes plus optional monitoring (rc.1) | Literature-oriented framing, searching, deep reading and synthesising evidence |
-| [Academic Paper Reviewer](academic-paper-reviewer.zip) | 7 roles, 3 phases, 5 modes (rc.1) | Stage-sensitive critique and verification of revisions |
+| [Academic Paper](academic-paper.zip) | 12 roles, 8 phases, 9 modes, 3 iterative loops and 5 quality gates (rc.3) | Thesis/paper drafting, rewriting, proofreading, feedback, citation/format checks |
+| [Design-Oriented Deep Research](design-oriented-deep-research.zip) | 13 roles, 6 phases, 7 modes plus optional monitoring (rc.3) | Literature-oriented framing, searching, deep reading and synthesising evidence |
+| [Academic Paper Reviewer](academic-paper-reviewer.zip) | 7 roles, 3 phases, 5 modes (rc.3) | Stage-sensitive critique and verification of revisions |
 | [Academic Pipeline](academic-pipeline.zip) | 3 roles, original 10 stage identifiers (rc.1) | Optional coordination from any relevant stage |
 
 Install each ZIP independently. Disable the previously installed version with the same internal name when testing. The research package retains the renamed identifier `design-oriented-deep-research`. Source directories are the canonical files. `python3 build_and_validate.py` reproduces each ZIP and manifest. Each archive contains one matching skill folder and its own licence and references.
 
-## Academic Paper rc.2: adaptive orchestration
+## Academic Paper: adaptive orchestration
 
-See the [Academic Paper workflow](academic-paper/SKILL.md): reasoning precedes new structure; role calls and handoffs are explicit; Loop A develops scientific reasoning, Loop B tests written argument and structure, Loop C repairs and re-verifies issues. G1–G5 check foundation, argument, discourse, evidence and final voice/fidelity where applicable. Each material defect is routed only to the responsible roles; review is internal role-based checking, not independent human peer review. Narrow editing and format conversion do not activate research. The other three packages remain unchanged at rc.1.
+See the [Academic Paper workflow](academic-paper/SKILL.md): reasoning precedes new structure; role calls and handoffs are explicit; Loop A develops scientific reasoning, Loop B tests written argument and structure, Loop C repairs and re-verifies issues. G1–G5 check foundation, argument, discourse, evidence and final voice/fidelity where applicable. Each material defect is routed only to the responsible roles; review is internal role-based checking, not independent human peer review. Narrow editing and format conversion do not activate research. The three main skills now use the same rc.3 intellectual and authorial protocols. Pipeline remains unchanged at rc.1.
+
+## Shared intellectual and authorial approach (rc.3)
+
+The [integrated authorial profile](academic-paper/references/authorial_voice_profile.md) now contains five calibrated dimensions (intellectual identity, voice, argument architecture, scientific authorship, collaborative agency) **and the Humanizer-informed final language diagnostic** in the same file. The contextual writing check is a small execution adapter, not a second style authority. Preserve the author's meaning, specific technical terms, uncertainty and evidence; no new material from a style pass, no detector-evasion goal. Research and Reviewer carry byte-identical copies for independent installation.
+
+The [reasoning operations](academic-paper/references/reasoning.md) and [scientific prose editor](academic-paper/references/scientific-prose-editor.md) guide targeted intellectual development and writing functions. [Deep reading](design-oriented-deep-research/references/reading.md) distinguishes source access from actual coverage, reconstructs the intellectual work, and transfers claim-linked evidence with source position and reader interpretation separate. [Research through Design](academic-paper/references/research-through-design.md) distinguishes theory, requirement, conjecture, actual making, observation, interpretation and warranted knowledge. [Stage-sensitive review](academic-paper-reviewer/references/review.md) applies five critical dimensions through existing roles, prioritising the first consequential break rather than polishing its symptoms.
+
+No new agents or mandatory forms. Choose only the reasoning/reading/writing/critical operations the task warrants. User's actual profile instructions and approved examples take precedence within scientific integrity and authorial permission.
 
 ## Scope and method
 
 Roles are executable instructions in the skill, not evidence that multiple independent agents or tools were invoked. Mode and current research state determine which work is necessary. For example, “Rewrite this paragraph without changing meaning or references” is not a request for a literature search; “Deep-read these sources and compare the mechanisms” is evidence work; “Review this prototype account; expert validation is planned” must remain stage-sensitive. Research through Design guides actual inquiry through making, iterative conceptual development, artefact versioning and warranted evaluation, not a mandatory paper format.
 
-The generic authorial working profile supports clear, direct, varied argument-driven academic writing. Apply the researcher's explicit project instructions and permitted author-authored examples first. Humanizer-informed final editing removes generic overstatement and mechanical prose patterns without adding facts or changing epistemic scope.
+The calibrated working profile supports clear, direct, varied argument-driven academic writing. Apply the researcher's explicit project instructions and permitted author-authored examples first. The Humanizer lens is embedded in the same profile; use it only in the permitted final prose refinement or direct style request.
 
 See [migration record](CHANGELOG.md), [validation and acceptance](VALIDATION.md) and [package hashes](manifest.json). This is a release candidate, not an accepted behavioural release.
 

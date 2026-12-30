@@ -9,7 +9,7 @@ EXPECTED={
  'academic-paper-reviewer':(7,3,5),
  'academic-pipeline':(3,10,0),
 }
-VERSIONS={name: "3.1.0-rc.2" if name=="academic-paper" else "3.1.0-rc.1" for name in EXPECTED}
+VERSIONS={name: "3.1.0-rc.1" if name=="academic-pipeline" else "3.1.0-rc.3" for name in EXPECTED}
 def require(test, label):
     if not test: raise AssertionError(label)
 def package(root):
@@ -93,9 +93,53 @@ def main():
     }.items():
         body=(ROOT/'academic-paper/agents'/f'{role}.md').read_text()
         for term in expected: require(term in body,f'{role}: missing {term}')
-    for f in ('authorial_voice_profile.md','writing_quality_check.md','scientific-prose-editor.md'):
-        require((ROOT/'academic-paper/references'/f).read_bytes()==(ROOT/'design-oriented-deep-research/references'/f).read_bytes(),f'shared {f}')
+    # Three independently installable packages must share exact intellectual/editing protocols.
+    primary=('academic-paper','design-oriented-deep-research','academic-paper-reviewer')
+    shared=('authorial_voice_profile.md','reasoning.md','reading.md','scientific-prose-editor.md','research-through-design.md')
+    for f in shared:
+        reference=(ROOT/primary[0]/'references'/f).read_bytes()
+        for other in primary[1:]:
+            require(reference==(ROOT/other/'references'/f).read_bytes(),f'shared {f}: {other}')
+    final_quality=(ROOT/primary[0]/'references'/'writing_quality_check.md').read_bytes()
+    require(final_quality==(ROOT/primary[1]/'references'/'writing_quality_check.md').read_bytes(),'shared final check')
+    profile=(ROOT/primary[0]/'references'/'authorial_voice_profile.md').read_text()
+    for heading in ('Intellectual identity','Authorial voice','Argumentative architecture','Scientific authorship','Collaborative agency','Integrated Humanizer — final authorial refinement'):
+        require(f'## {heading}' in profile,f'profile dimension: {heading}')
+    require('not a second rewrite' in profile and 'no new or stronger claims' in profile.lower(),'profile: Humanizer fidelity')
+    require('(authorial_voice_profile.md)' in final_quality.decode(),'P7 refers to same profile')
+    # Table rows from the new diagnostic repertoires; expected progressions are
+    # intentionally selective rather than mandatory chains. These checks inspect
+    # written contracts; they are not evaluations of agent outputs.
+    def rows(file,section,expected):
+        body=file.read_text().split(section,1)[1]
+        table=re.findall(r'^\| ([^|]+?) \|',body,re.M)
+        require(table[:len(expected)+1][1:]==expected,f'{file.name}: {table[:len(expected)+1]}')
+    base=ROOT/primary[0]/'references'
+    rows(base/'reasoning.md','## Select the operation that advances the question',
+         ['Conceptual clarification','Mechanism analysis','Relational/system reasoning','Comparative reasoning','Critical reasoning','Abductive reasoning','Generative reasoning','Reflexive reasoning'])
+    rows(base/'scientific-prose-editor.md','## Choose the intellectual function, then compose',
+         ['Descriptive','Explanatory','Conceptual','Critical','Synthetic','Reflective design','Argumentative'])
+    rows(base/'reading.md','## Reading depth is a task choice',
+         ['Orientation / screening','Targeted evidential reading','Analytical deep reading','Whole-work reading'])
+    rows(base/'research-through-design.md','## Trace learning through making',
+         ['Theoretical ground','Design requirement','Conjecture','Materialisation','Observation','Interpretation','Knowledge contribution'])
+    rows(ROOT/'academic-paper-reviewer/references/review.md','## Five dimensions of critical assessment',
+         ['Scientific','Epistemological','Methodological','Argumentative','Editorial'])
+    for skill, role, terms in [
+        ('academic-paper','argument_builder_agent',('reasoning operations','intellectual difficulty','actual analysis','An outline is optional')),
+        ('academic-paper','draft_writer_agent',('integrated authorial profile','intellectual functions','Humanizer diagnostic','fidelity')),
+        ('academic-paper','literature_strategist_agent',('analytical deep reading','whole-work coverage','reader interpretation')),
+        ('design-oriented-deep-research','bibliography_agent',('reading depth','full text access from full-work inspection','reader’s inference')),
+        ('design-oriented-deep-research','source_verification_agent',('actual reading scope','source’s own position','targeted deep rereading')),
+        ('design-oriented-deep-research','synthesis_agent',('reasoning operations','claim/evidence map','actual intellectual result')),
+        ('design-oriented-deep-research','report_compiler_agent',('integrated authorial profile','Humanizer diagnostic')),
+        ('academic-paper-reviewer','field_analyst_agent',('epistemological','critical dimension')),
+        ('academic-paper-reviewer','domain_reviewer_agent',('deep reading','reasoning operations')),
+        ('academic-paper-reviewer','editorial_synthesizer_agent',('primary critical dimension','responsible repair role')),
+    ]:
+        body=(ROOT/skill/'agents'/f'{role}.md').read_text()
+        for term in terms: require(term in body,f'{skill}/{role}: missing {term}')
     (ROOT/'manifest.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps(report,indent=2))
-    print('PASS: role contracts, relative links, independent packaging, deterministic ZIPs, payload byte equality and static route checks.')
+    print('PASS: role contracts, shared profiles and intellectual protocols, diagnostic tables, relative links, independent packaging, deterministic ZIPs, payload byte equality and static route checks.')
 if __name__=='__main__':main()

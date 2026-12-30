@@ -3,7 +3,7 @@ name: academic-paper-reviewer
 description: "Critique a scientific manuscript, thesis chapter, proposal, design research or methodology. Use for review my paper, critique, manuscript audit, methodology review, verification of revisions or guided review. Produces grounded critical assessments and actionable revisions, not automatic rewriting."
 license: "CC BY-NC 4.0"
 metadata:
-  version: "3.1.0-rc.1"
+  version: "3.1.0-rc.3"
 ---
 
 # Academic Paper Reviewer — Multi-Perspective Review Team
@@ -47,9 +47,9 @@ Re-review returns to actual issue IDs and new version; bring in relevant Phase 1
 
 ## Scientific review criteria
 
-Use [review](references/review.md) to set stage-appropriate criteria, [reasoning](references/reasoning.md) for inferential challenges, [reading](references/reading.md) and [evidence](references/evidence.md) for exact claims, [Research through Design](references/research-through-design.md) for making and artefact-mediated knowledge, [method fit](references/method-fit.md), and [readiness](references/readiness.md) for participant/sensitive-data work. Consult quantitative, qualitative, mixed methods and formal review references only if relevant. [Agency](references/agency.md) protects independent authorial decisions; [scientific prose editor](references/scientific-prose-editor.md) and [authorial profile](references/authorial_voice_profile.md) distinguish optional style choices from a scientific defect.
+Use [review](references/review.md) to set stage-appropriate criteria and allocate scientific, epistemological, methodological, argumentative and editorial dimensions across the existing reviewer lenses (not new roles or scores), [reasoning](references/reasoning.md) for inferential challenges, [reading](references/reading.md) and [evidence](references/evidence.md) for exact claims, [Research through Design](references/research-through-design.md) for making and artefact-mediated knowledge, [method fit](references/method-fit.md), and [readiness](references/readiness.md) for participant/sensitive-data work. Consult quantitative, qualitative, mixed methods and formal review references only if relevant. [Agency](references/agency.md) protects independent authorial decisions; [scientific prose editor](references/scientific-prose-editor.md) and [integrated authorial profile](references/authorial_voice_profile.md) distinguish optional style choices from a scientific defect; the profile’s Humanizer diagnostic can identify a prose issue but grants no editing permission.
 
-Each consequential issue: ID, exact manuscript version/location, claim and evidence or missing evidence, severity, consequence, feasible correction, verification criterion, assessment status. Separate confirmed defect from unchecked support, proposed alternative and style preference. No fixed requirement for a number of flaws, numeric score or symmetrical praise. Critical integrity or readiness issues remain explicit regardless of other strengths. Do not impose publication expectations or numerical methods on conceptual, exploratory or ongoing design work.
+Each consequential issue: ID, exact manuscript version/location, primary critical dimension/lens, claim and evidence or missing evidence, severity, consequence, feasible correction and responsible repair role, verification criterion, assessment status. Separate confirmed defect from unchecked support, proposed alternative and style preference. No fixed requirement for a number of flaws, numeric score or symmetrical praise. Critical integrity or readiness issues remain explicit regardless of other strengths. Do not impose publication expectations or numerical methods on conceptual, exploratory or ongoing design work.
 
 ## Templates, examples and handoff
 

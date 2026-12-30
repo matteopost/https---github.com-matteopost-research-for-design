@@ -5,8 +5,8 @@ Manuscript/version: [ ] | Review scope/stage: [ ]
 ## Lens synthesis
 [Convergence across lenses, disagreements, unresolved evidence; these are AI-assisted perspectives.]
 ## Revision Roadmap
-| Priority / ID | Problem and location | Evidence and consequence | Proposed action and dependency | Verification | Decision/status |
-|---|---|---|---|---|---|
-| | | | | | |
+| Priority / ID | Critical dimension | Problem and location | Evidence and consequence | Proposed action / responsible role / dependency | Verification | Decision/status |
+|---|---|---|---|---|---|---|
+| | | | | | | |
 ## Residual limitations and next checks
 [Actual coverage, author-owned choices and material blockers.]

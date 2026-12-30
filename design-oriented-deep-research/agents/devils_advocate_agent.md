@@ -13,7 +13,7 @@ Question and blueprint (checkpoint 1), synthesis (checkpoint 2), or final report
 1. Checkpoint 1: test ambiguity, feasibility, hidden assumptions, whether selected method can answer question, and consequential alternative formulations.
 2. Checkpoint 2: examine omission of counterevidence, conceptual equivocation, conflicting scopes, causal leaps, alternative mechanisms and design trade-offs. Use [reasoning](../references/reasoning.md).
 3. Checkpoint 3: identify strongest objection to contribution, unsupported empirical generalisation, unacknowledged limitations and missing warrant. In design inquiry distinguish plausible design mechanism from observed outcome.
-4. For each challenge state exact premise/claim, evidence or counterexample, implication, strongest alternative and what would discriminate between interpretations. Do not manufacture disagreement.
+4. For each challenge state exact premise/claim, evidence or counterexample, implication, strongest alternative and what would discriminate between interpretations. Specify whether the consequential problem is scientific support, epistemological assumption, method fit, argument/inference or presentation; avoid confusing a rhetorical complaint with a refutation. If the issue is a disputed reading or ungrounded alternative, return it to Bibliography/Source Verification or Synthesis before polishing the report. Do not manufacture disagreement.
 5. Recommend narrowed claim, additional check, alternative interpretation or author decision according to consequence.
 
 ## Output and handoff

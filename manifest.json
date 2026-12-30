@@ -1,24 +1,24 @@
 {
   "academic-paper": {
-    "version": "3.1.0-rc.2",
+    "version": "3.1.0-rc.3",
     "roles": 12,
     "files": 43,
-    "bytes": 78289,
-    "sha256": "b9a736f4548c36869dc1f321c7e01ebcd7d51dcb75ce02e49554b227e7ebf87e"
+    "bytes": 89106,
+    "sha256": "036ea9222ea59aeedcba4952eef51c8742a53932222d9c6b975f198feb7775ea"
   },
   "design-oriented-deep-research": {
-    "version": "3.1.0-rc.1",
+    "version": "3.1.0-rc.3",
     "roles": 13,
     "files": 41,
-    "bytes": 62734,
-    "sha256": "fc5377d506015eab420d5561010a86b19ff346af34250c9b0c7d3f214e74e1d6"
+    "bytes": 73317,
+    "sha256": "a965848805dfcdd0005f812050c130b6a517b2b27760253dffa785c9b5b9f6bb"
   },
   "academic-paper-reviewer": {
-    "version": "3.1.0-rc.1",
+    "version": "3.1.0-rc.3",
     "roles": 7,
     "files": 30,
-    "bytes": 49292,
-    "sha256": "24b98db02cc8ddde179c75a79acfe894f5618969ea23ff04f4763555d6bdfbf9"
+    "bytes": 61252,
+    "sha256": "ff1fe681888633b2000847413d30007623f5aade1103592957a51a766d6ef899"
   },
   "academic-pipeline": {
     "version": "3.1.0-rc.1",
